@@ -1,0 +1,1512 @@
+{
+  "scanned_files": 97,
+  "total_findings": 337,
+  "by_kind": {
+    "blocking_sleep": 292,
+    "infinite_loop": 15,
+    "hard_exit": 2,
+    "text_encoding": 28
+  },
+  "findings": [
+    {
+      "kind": "blocking_sleep",
+      "path": "main.py",
+      "line": 330,
+      "excerpt": "time.sleep(6)"
+    },
+    {
+      "kind": "infinite_loop",
+      "path": "main.py",
+      "line": 408,
+      "excerpt": "while True:"
+    },
+    {
+      "kind": "infinite_loop",
+      "path": "main.py",
+      "line": 447,
+      "excerpt": "while True:"
+    },
+    {
+      "kind": "infinite_loop",
+      "path": "main.py",
+      "line": 456,
+      "excerpt": "while True:"
+    },
+    {
+      "kind": "infinite_loop",
+      "path": "main.py",
+      "line": 471,
+      "excerpt": "while True:"
+    },
+    {
+      "kind": "infinite_loop",
+      "path": "main.py",
+      "line": 503,
+      "excerpt": ""
+    },
+    {
+      "kind": "infinite_loop",
+      "path": "test.py",
+      "line": 9,
+      "excerpt": "while True:"
+    },
+    {
+      "kind": "blocking_sleep",
+      "path": "ui.py",
+      "line": 543,
+      "excerpt": "time.sleep(0.1)"
+    },
+    {
+      "kind": "hard_exit",
+      "path": "ui.py",
+      "line": 121,
+      "excerpt": "self.root.protocol(\"WM_DELETE_WINDOW\", lambda: os._exit(0))"
+    },
+    {
+      "kind": "blocking_sleep",
+      "path": "actions\\action_protocol.py",
+      "line": 26,
+      "excerpt": "time.sleep(warmup_seconds)"
+    },
+    {
+      "kind": "blocking_sleep",
+      "path": "actions\\auto_pilot.py",
+      "line": 27,
+      "excerpt": "time.sleep(2)"
+    },
+    {
+      "kind": "blocking_sleep",
+      "path": "actions\\auto_pilot.py",
+      "line": 31,
+      "excerpt": "time.sleep(1)"
+    },
+    {
+      "kind": "blocking_sleep",
+      "path": "actions\\cinema_mode.py",
+      "line": 21,
+      "excerpt": "time.sleep(0.5)"
+    },
+    {
+      "kind": "blocking_sleep",
+      "path": "actions\\computer_settings.py",
+      "line": 98,
+      "excerpt": "time.sleep(0.3)"
+    },
+    {
+      "kind": "blocking_sleep",
+      "path": "actions\\computer_settings.py",
+      "line": 107,
+      "excerpt": "time.sleep(0.3)"
+    },
+    {
+      "kind": "blocking_sleep",
+      "path": "actions\\computer_settings.py",
+      "line": 230,
+      "excerpt": "time.sleep(0.8)"
+    },
+    {
+      "kind": "blocking_sleep",
+      "path": "actions\\computer_settings.py",
+      "line": 278,
+      "excerpt": "time.sleep(0.1)"
+    },
+    {
+      "kind": "blocking_sleep",
+      "path": "actions\\computer_settings.py",
+      "line": 283,
+      "excerpt": "time.sleep(0.1)"
+    },
+    {
+      "kind": "blocking_sleep",
+      "path": "actions\\computer_settings.py",
+      "line": 356,
+      "excerpt": "time.sleep(0.3)"
+    },
+    {
+      "kind": "blocking_sleep",
+      "path": "actions\\computer_settings.py",
+      "line": 364,
+      "excerpt": "time.sleep(0.3)"
+    },
+    {
+      "kind": "blocking_sleep",
+      "path": "actions\\dev_agent.py",
+      "line": 240,
+      "excerpt": "time.sleep(2)"
+    },
+    {
+      "kind": "blocking_sleep",
+      "path": "actions\\entertainment_mode.py",
+      "line": 14,
+      "excerpt": "time.sleep(0.4)"
+    },
+    {
+      "kind": "blocking_sleep",
+      "path": "actions\\evrim_motoru.py",
+      "line": 92,
+      "excerpt": "time.sleep(72000)"
+    },
+    {
+      "kind": "blocking_sleep",
+      "path": "actions\\evrim_motoru.py",
+      "line": 95,
+      "excerpt": "time.sleep(3600)"
+    },
+    {
+      "kind": "blocking_sleep",
+      "path": "actions\\evrim_motoru.py",
+      "line": 97,
+      "excerpt": "time.sleep(3600)"
+    },
+    {
+      "kind": "infinite_loop",
+      "path": "actions\\evrim_motoru.py",
+      "line": 81,
+      "excerpt": "while True:"
+    },
+    {
+      "kind": "blocking_sleep",
+      "path": "actions\\flight_finder.py",
+      "line": 168,
+      "excerpt": "time.sleep(5)"
+    },
+    {
+      "kind": "blocking_sleep",
+      "path": "actions\\game_updater.py",
+      "line": 129,
+      "excerpt": "time.sleep(1.5)"
+    },
+    {
+      "kind": "blocking_sleep",
+      "path": "actions\\game_updater.py",
+      "line": 243,
+      "excerpt": "time.sleep(1)"
+    },
+    {
+      "kind": "blocking_sleep",
+      "path": "actions\\game_updater.py",
+      "line": 246,
+      "excerpt": "time.sleep(4)"
+    },
+    {
+      "kind": "blocking_sleep",
+      "path": "actions\\game_updater.py",
+      "line": 248,
+      "excerpt": "time.sleep(2)"
+    },
+    {
+      "kind": "blocking_sleep",
+      "path": "actions\\game_updater.py",
+      "line": 288,
+      "excerpt": "time.sleep(0.3)"
+    },
+    {
+      "kind": "blocking_sleep",
+      "path": "actions\\game_updater.py",
+      "line": 420,
+      "excerpt": "time.sleep(0.15)"
+    },
+    {
+      "kind": "blocking_sleep",
+      "path": "actions\\game_updater.py",
+      "line": 469,
+      "excerpt": "time.sleep(0.5)"
+    },
+    {
+      "kind": "blocking_sleep",
+      "path": "actions\\game_updater.py",
+      "line": 492,
+      "excerpt": "time.sleep(0.4)"
+    },
+    {
+      "kind": "blocking_sleep",
+      "path": "actions\\game_updater.py",
+      "line": 520,
+      "excerpt": "time.sleep(0.5)"
+    },
+    {
+      "kind": "blocking_sleep",
+      "path": "actions\\game_updater.py",
+      "line": 533,
+      "excerpt": "time.sleep(0.4)"
+    },
+    {
+      "kind": "blocking_sleep",
+      "path": "actions\\game_updater.py",
+      "line": 540,
+      "excerpt": "time.sleep(0.2)"
+    },
+    {
+      "kind": "blocking_sleep",
+      "path": "actions\\game_updater.py",
+      "line": 542,
+      "excerpt": "time.sleep(0.2)"
+    },
+    {
+      "kind": "blocking_sleep",
+      "path": "actions\\game_updater.py",
+      "line": 610,
+      "excerpt": "time.sleep(5)"
+    },
+    {
+      "kind": "blocking_sleep",
+      "path": "actions\\game_updater.py",
+      "line": 620,
+      "excerpt": "time.sleep(check_interval)"
+    },
+    {
+      "kind": "blocking_sleep",
+      "path": "actions\\game_updater.py",
+      "line": 623,
+      "excerpt": "time.sleep(5)"
+    },
+    {
+      "kind": "blocking_sleep",
+      "path": "actions\\game_updater.py",
+      "line": 677,
+      "excerpt": "time.sleep(0.5)"
+    },
+    {
+      "kind": "blocking_sleep",
+      "path": "actions\\ghost_mode.py",
+      "line": 24,
+      "excerpt": "time.sleep(0.5)"
+    },
+    {
+      "kind": "blocking_sleep",
+      "path": "actions\\macro_master.py",
+      "line": 7,
+      "excerpt": "time.sleep(2) # Patronun fareyi doğru yere götürmesi için 2 saniye süre veriyoruz"
+    },
+    {
+      "kind": "blocking_sleep",
+      "path": "actions\\macro_master.py",
+      "line": 10,
+      "excerpt": "time.sleep(0.05)"
+    },
+    {
+      "kind": "blocking_sleep",
+      "path": "actions\\morning_alarm.py",
+      "line": 13,
+      "excerpt": "time.sleep(30) # Her 30 saniyede bir saati kontrol et"
+    },
+    {
+      "kind": "infinite_loop",
+      "path": "actions\\morning_alarm.py",
+      "line": 9,
+      "excerpt": "while True:"
+    },
+    {
+      "kind": "blocking_sleep",
+      "path": "actions\\observer_mode.py",
+      "line": 8,
+      "excerpt": "time.sleep(8) # Arka planda bir süre izleme yapar"
+    },
+    {
+      "kind": "blocking_sleep",
+      "path": "actions\\reminder.py",
+      "line": 9,
+      "excerpt": "time.sleep(delay_seconds)"
+    },
+    {
+      "kind": "blocking_sleep",
+      "path": "actions\\reminder.py",
+      "line": 35,
+      "excerpt": "time.sleep(0.1)"
+    },
+    {
+      "kind": "blocking_sleep",
+      "path": "actions\\security_mode.py",
+      "line": 140,
+      "excerpt": "time.sleep(0.05)"
+    },
+    {
+      "kind": "blocking_sleep",
+      "path": "actions\\security_mode.py",
+      "line": 161,
+      "excerpt": "time.sleep(0.05)"
+    },
+    {
+      "kind": "blocking_sleep",
+      "path": "actions\\security_mode.py",
+      "line": 190,
+      "excerpt": "time.sleep(1.2)"
+    },
+    {
+      "kind": "blocking_sleep",
+      "path": "actions\\security_mode.py",
+      "line": 192,
+      "excerpt": "time.sleep(0.2)"
+    },
+    {
+      "kind": "blocking_sleep",
+      "path": "actions\\security_mode.py",
+      "line": 195,
+      "excerpt": "time.sleep(0.4)"
+    },
+    {
+      "kind": "blocking_sleep",
+      "path": "actions\\security_mode.py",
+      "line": 198,
+      "excerpt": "time.sleep(0.2)"
+    },
+    {
+      "kind": "blocking_sleep",
+      "path": "actions\\security_mode.py",
+      "line": 202,
+      "excerpt": "time.sleep(0.2)"
+    },
+    {
+      "kind": "blocking_sleep",
+      "path": "actions\\security_mode.py",
+      "line": 216,
+      "excerpt": "time.sleep(0.3)"
+    },
+    {
+      "kind": "infinite_loop",
+      "path": "actions\\security_mode.py",
+      "line": 134,
+      "excerpt": "while True:"
+    },
+    {
+      "kind": "infinite_loop",
+      "path": "actions\\security_mode.py",
+      "line": 144,
+      "excerpt": "while True:"
+    },
+    {
+      "kind": "blocking_sleep",
+      "path": "actions\\shadow_record.py",
+      "line": 20,
+      "excerpt": "time.sleep(1)"
+    },
+    {
+      "kind": "blocking_sleep",
+      "path": "actions\\share_location.py",
+      "line": 25,
+      "excerpt": "time.sleep(0.2)"
+    },
+    {
+      "kind": "blocking_sleep",
+      "path": "actions\\share_location.py",
+      "line": 28,
+      "excerpt": "time.sleep(0.3)"
+    },
+    {
+      "kind": "blocking_sleep",
+      "path": "actions\\share_location.py",
+      "line": 31,
+      "excerpt": "time.sleep(0.2)"
+    },
+    {
+      "kind": "blocking_sleep",
+      "path": "actions\\share_location.py",
+      "line": 34,
+      "excerpt": "time.sleep(0.2)"
+    },
+    {
+      "kind": "blocking_sleep",
+      "path": "actions\\smart_reminder.py",
+      "line": 8,
+      "excerpt": "time.sleep(minutes * 60)"
+    },
+    {
+      "kind": "blocking_sleep",
+      "path": "actions\\smart_reminder.py",
+      "line": 26,
+      "excerpt": "time.sleep(0.1)"
+    },
+    {
+      "kind": "blocking_sleep",
+      "path": "actions\\social_ghost.py",
+      "line": 13,
+      "excerpt": "time.sleep(0.5)"
+    },
+    {
+      "kind": "blocking_sleep",
+      "path": "actions\\tv_dominance.py",
+      "line": 73,
+      "excerpt": "time.sleep(0.5)"
+    },
+    {
+      "kind": "blocking_sleep",
+      "path": "actions\\tv_dominance.py",
+      "line": 84,
+      "excerpt": "time.sleep(2)"
+    },
+    {
+      "kind": "infinite_loop",
+      "path": "actions\\vision_module.py",
+      "line": 34,
+      "excerpt": "while True:"
+    },
+    {
+      "kind": "blocking_sleep",
+      "path": "agent\\executor.py",
+      "line": 321,
+      "excerpt": "import time; time.sleep(2)"
+    },
+    {
+      "kind": "infinite_loop",
+      "path": "agent\\executor.py",
+      "line": 267,
+      "excerpt": ""
+    },
+    {
+      "kind": "text_encoding",
+      "path": "core\\audit_engine.py",
+      "line": 21,
+      "excerpt": "MOJIBAKE_MARKERS = (\"Ã\", \"Å\", \"â€\", \"ðŸ\", \"\\ufffd\")"
+    },
+    {
+      "kind": "text_encoding",
+      "path": "core\\memory_core.py",
+      "line": 44,
+      "excerpt": "\"Ã¼\": \"ü\","
+    },
+    {
+      "kind": "text_encoding",
+      "path": "core\\memory_core.py",
+      "line": 45,
+      "excerpt": "\"Ãœ\": \"Ü\","
+    },
+    {
+      "kind": "text_encoding",
+      "path": "core\\memory_core.py",
+      "line": 46,
+      "excerpt": "\"Ã¶\": \"ö\","
+    },
+    {
+      "kind": "text_encoding",
+      "path": "core\\memory_core.py",
+      "line": 47,
+      "excerpt": "\"Ã–\": \"Ö\","
+    },
+    {
+      "kind": "text_encoding",
+      "path": "core\\memory_core.py",
+      "line": 48,
+      "excerpt": "\"Ã§\": \"ç\","
+    },
+    {
+      "kind": "text_encoding",
+      "path": "core\\memory_core.py",
+      "line": 49,
+      "excerpt": "\"Ã‡\": \"Ç\","
+    },
+    {
+      "kind": "text_encoding",
+      "path": "core\\memory_core.py",
+      "line": 52,
+      "excerpt": "\"ÅŸ\": \"ş\","
+    },
+    {
+      "kind": "text_encoding",
+      "path": "core\\memory_core.py",
+      "line": 53,
+      "excerpt": "\"Åž\": \"Ş\","
+    },
+    {
+      "kind": "text_encoding",
+      "path": "core\\memory_core.py",
+      "line": 54,
+      "excerpt": "\"â€”\": \"-\","
+    },
+    {
+      "kind": "text_encoding",
+      "path": "core\\memory_core.py",
+      "line": 55,
+      "excerpt": "\"â€“\": \"-\","
+    },
+    {
+      "kind": "text_encoding",
+      "path": "core\\memory_core.py",
+      "line": 56,
+      "excerpt": "\"â€™\": \"'\","
+    },
+    {
+      "kind": "text_encoding",
+      "path": "core\\memory_core.py",
+      "line": 57,
+      "excerpt": "\"â€œ\": '\"',"
+    },
+    {
+      "kind": "text_encoding",
+      "path": "core\\memory_core.py",
+      "line": 58,
+      "excerpt": "\"â€\": '\"',"
+    },
+    {
+      "kind": "blocking_sleep",
+      "path": "memory\\project_audit_report.json",
+      "line": 15,
+      "excerpt": "\"excerpt\": \"time.sleep(6)\""
+    },
+    {
+      "kind": "blocking_sleep",
+      "path": "memory\\project_audit_report.json",
+      "line": 57,
+      "excerpt": "\"excerpt\": \"time.sleep(0.1)\""
+    },
+    {
+      "kind": "blocking_sleep",
+      "path": "memory\\project_audit_report.json",
+      "line": 69,
+      "excerpt": "\"excerpt\": \"time.sleep(warmup_seconds)\""
+    },
+    {
+      "kind": "blocking_sleep",
+      "path": "memory\\project_audit_report.json",
+      "line": 75,
+      "excerpt": "\"excerpt\": \"time.sleep(2)\""
+    },
+    {
+      "kind": "blocking_sleep",
+      "path": "memory\\project_audit_report.json",
+      "line": 81,
+      "excerpt": "\"excerpt\": \"time.sleep(1)\""
+    },
+    {
+      "kind": "blocking_sleep",
+      "path": "memory\\project_audit_report.json",
+      "line": 87,
+      "excerpt": "\"excerpt\": \"time.sleep(0.5)\""
+    },
+    {
+      "kind": "blocking_sleep",
+      "path": "memory\\project_audit_report.json",
+      "line": 93,
+      "excerpt": "\"excerpt\": \"time.sleep(0.3)\""
+    },
+    {
+      "kind": "blocking_sleep",
+      "path": "memory\\project_audit_report.json",
+      "line": 99,
+      "excerpt": "\"excerpt\": \"time.sleep(0.3)\""
+    },
+    {
+      "kind": "blocking_sleep",
+      "path": "memory\\project_audit_report.json",
+      "line": 105,
+      "excerpt": "\"excerpt\": \"time.sleep(0.8)\""
+    },
+    {
+      "kind": "blocking_sleep",
+      "path": "memory\\project_audit_report.json",
+      "line": 111,
+      "excerpt": "\"excerpt\": \"time.sleep(0.1)\""
+    },
+    {
+      "kind": "blocking_sleep",
+      "path": "memory\\project_audit_report.json",
+      "line": 117,
+      "excerpt": "\"excerpt\": \"time.sleep(0.1)\""
+    },
+    {
+      "kind": "blocking_sleep",
+      "path": "memory\\project_audit_report.json",
+      "line": 123,
+      "excerpt": "\"excerpt\": \"time.sleep(0.3)\""
+    },
+    {
+      "kind": "blocking_sleep",
+      "path": "memory\\project_audit_report.json",
+      "line": 129,
+      "excerpt": "\"excerpt\": \"time.sleep(0.3)\""
+    },
+    {
+      "kind": "blocking_sleep",
+      "path": "memory\\project_audit_report.json",
+      "line": 135,
+      "excerpt": "\"excerpt\": \"time.sleep(2)\""
+    },
+    {
+      "kind": "blocking_sleep",
+      "path": "memory\\project_audit_report.json",
+      "line": 141,
+      "excerpt": "\"excerpt\": \"time.sleep(0.4)\""
+    },
+    {
+      "kind": "blocking_sleep",
+      "path": "memory\\project_audit_report.json",
+      "line": 147,
+      "excerpt": "\"excerpt\": \"time.sleep(72000)\""
+    },
+    {
+      "kind": "blocking_sleep",
+      "path": "memory\\project_audit_report.json",
+      "line": 153,
+      "excerpt": "\"excerpt\": \"time.sleep(3600)\""
+    },
+    {
+      "kind": "blocking_sleep",
+      "path": "memory\\project_audit_report.json",
+      "line": 159,
+      "excerpt": "\"excerpt\": \"time.sleep(3600)\""
+    },
+    {
+      "kind": "blocking_sleep",
+      "path": "memory\\project_audit_report.json",
+      "line": 171,
+      "excerpt": "\"excerpt\": \"time.sleep(5)\""
+    },
+    {
+      "kind": "blocking_sleep",
+      "path": "memory\\project_audit_report.json",
+      "line": 177,
+      "excerpt": "\"excerpt\": \"time.sleep(1.5)\""
+    },
+    {
+      "kind": "blocking_sleep",
+      "path": "memory\\project_audit_report.json",
+      "line": 183,
+      "excerpt": "\"excerpt\": \"time.sleep(1)\""
+    },
+    {
+      "kind": "blocking_sleep",
+      "path": "memory\\project_audit_report.json",
+      "line": 189,
+      "excerpt": "\"excerpt\": \"time.sleep(4)\""
+    },
+    {
+      "kind": "blocking_sleep",
+      "path": "memory\\project_audit_report.json",
+      "line": 195,
+      "excerpt": "\"excerpt\": \"time.sleep(2)\""
+    },
+    {
+      "kind": "blocking_sleep",
+      "path": "memory\\project_audit_report.json",
+      "line": 201,
+      "excerpt": "\"excerpt\": \"time.sleep(0.3)\""
+    },
+    {
+      "kind": "blocking_sleep",
+      "path": "memory\\project_audit_report.json",
+      "line": 207,
+      "excerpt": "\"excerpt\": \"time.sleep(0.15)\""
+    },
+    {
+      "kind": "blocking_sleep",
+      "path": "memory\\project_audit_report.json",
+      "line": 213,
+      "excerpt": "\"excerpt\": \"time.sleep(0.5)\""
+    },
+    {
+      "kind": "blocking_sleep",
+      "path": "memory\\project_audit_report.json",
+      "line": 219,
+      "excerpt": "\"excerpt\": \"time.sleep(0.4)\""
+    },
+    {
+      "kind": "blocking_sleep",
+      "path": "memory\\project_audit_report.json",
+      "line": 225,
+      "excerpt": "\"excerpt\": \"time.sleep(0.5)\""
+    },
+    {
+      "kind": "blocking_sleep",
+      "path": "memory\\project_audit_report.json",
+      "line": 231,
+      "excerpt": "\"excerpt\": \"time.sleep(0.4)\""
+    },
+    {
+      "kind": "blocking_sleep",
+      "path": "memory\\project_audit_report.json",
+      "line": 237,
+      "excerpt": "\"excerpt\": \"time.sleep(0.2)\""
+    },
+    {
+      "kind": "blocking_sleep",
+      "path": "memory\\project_audit_report.json",
+      "line": 243,
+      "excerpt": "\"excerpt\": \"time.sleep(0.2)\""
+    },
+    {
+      "kind": "blocking_sleep",
+      "path": "memory\\project_audit_report.json",
+      "line": 249,
+      "excerpt": "\"excerpt\": \"time.sleep(5)\""
+    },
+    {
+      "kind": "blocking_sleep",
+      "path": "memory\\project_audit_report.json",
+      "line": 255,
+      "excerpt": "\"excerpt\": \"time.sleep(check_interval)\""
+    },
+    {
+      "kind": "blocking_sleep",
+      "path": "memory\\project_audit_report.json",
+      "line": 261,
+      "excerpt": "\"excerpt\": \"time.sleep(5)\""
+    },
+    {
+      "kind": "blocking_sleep",
+      "path": "memory\\project_audit_report.json",
+      "line": 267,
+      "excerpt": "\"excerpt\": \"time.sleep(0.5)\""
+    },
+    {
+      "kind": "blocking_sleep",
+      "path": "memory\\project_audit_report.json",
+      "line": 273,
+      "excerpt": "\"excerpt\": \"time.sleep(0.5)\""
+    },
+    {
+      "kind": "blocking_sleep",
+      "path": "memory\\project_audit_report.json",
+      "line": 279,
+      "excerpt": "\"excerpt\": \"time.sleep(2) # Patronun fareyi doğru yere götürmesi için 2 saniye süre veriyoruz\""
+    },
+    {
+      "kind": "blocking_sleep",
+      "path": "memory\\project_audit_report.json",
+      "line": 285,
+      "excerpt": "\"excerpt\": \"time.sleep(0.05)\""
+    },
+    {
+      "kind": "blocking_sleep",
+      "path": "memory\\project_audit_report.json",
+      "line": 291,
+      "excerpt": "\"excerpt\": \"time.sleep(30) # Her 30 saniyede bir saati kontrol et\""
+    },
+    {
+      "kind": "blocking_sleep",
+      "path": "memory\\project_audit_report.json",
+      "line": 303,
+      "excerpt": "\"excerpt\": \"time.sleep(8) # Arka planda bir süre izleme yapar\""
+    },
+    {
+      "kind": "blocking_sleep",
+      "path": "memory\\project_audit_report.json",
+      "line": 309,
+      "excerpt": "\"excerpt\": \"time.sleep(delay_seconds)\""
+    },
+    {
+      "kind": "blocking_sleep",
+      "path": "memory\\project_audit_report.json",
+      "line": 315,
+      "excerpt": "\"excerpt\": \"time.sleep(0.1)\""
+    },
+    {
+      "kind": "blocking_sleep",
+      "path": "memory\\project_audit_report.json",
+      "line": 321,
+      "excerpt": "\"excerpt\": \"time.sleep(0.05)\""
+    },
+    {
+      "kind": "blocking_sleep",
+      "path": "memory\\project_audit_report.json",
+      "line": 327,
+      "excerpt": "\"excerpt\": \"time.sleep(0.05)\""
+    },
+    {
+      "kind": "blocking_sleep",
+      "path": "memory\\project_audit_report.json",
+      "line": 333,
+      "excerpt": "\"excerpt\": \"time.sleep(1.2)\""
+    },
+    {
+      "kind": "blocking_sleep",
+      "path": "memory\\project_audit_report.json",
+      "line": 339,
+      "excerpt": "\"excerpt\": \"time.sleep(0.2)\""
+    },
+    {
+      "kind": "blocking_sleep",
+      "path": "memory\\project_audit_report.json",
+      "line": 345,
+      "excerpt": "\"excerpt\": \"time.sleep(0.4)\""
+    },
+    {
+      "kind": "blocking_sleep",
+      "path": "memory\\project_audit_report.json",
+      "line": 351,
+      "excerpt": "\"excerpt\": \"time.sleep(0.2)\""
+    },
+    {
+      "kind": "blocking_sleep",
+      "path": "memory\\project_audit_report.json",
+      "line": 357,
+      "excerpt": "\"excerpt\": \"time.sleep(0.2)\""
+    },
+    {
+      "kind": "blocking_sleep",
+      "path": "memory\\project_audit_report.json",
+      "line": 363,
+      "excerpt": "\"excerpt\": \"time.sleep(0.3)\""
+    },
+    {
+      "kind": "blocking_sleep",
+      "path": "memory\\project_audit_report.json",
+      "line": 381,
+      "excerpt": "\"excerpt\": \"time.sleep(1)\""
+    },
+    {
+      "kind": "blocking_sleep",
+      "path": "memory\\project_audit_report.json",
+      "line": 387,
+      "excerpt": "\"excerpt\": \"time.sleep(0.2)\""
+    },
+    {
+      "kind": "blocking_sleep",
+      "path": "memory\\project_audit_report.json",
+      "line": 393,
+      "excerpt": "\"excerpt\": \"time.sleep(0.3)\""
+    },
+    {
+      "kind": "blocking_sleep",
+      "path": "memory\\project_audit_report.json",
+      "line": 399,
+      "excerpt": "\"excerpt\": \"time.sleep(0.2)\""
+    },
+    {
+      "kind": "blocking_sleep",
+      "path": "memory\\project_audit_report.json",
+      "line": 405,
+      "excerpt": "\"excerpt\": \"time.sleep(0.2)\""
+    },
+    {
+      "kind": "blocking_sleep",
+      "path": "memory\\project_audit_report.json",
+      "line": 411,
+      "excerpt": "\"excerpt\": \"time.sleep(minutes * 60)\""
+    },
+    {
+      "kind": "blocking_sleep",
+      "path": "memory\\project_audit_report.json",
+      "line": 417,
+      "excerpt": "\"excerpt\": \"time.sleep(0.1)\""
+    },
+    {
+      "kind": "blocking_sleep",
+      "path": "memory\\project_audit_report.json",
+      "line": 423,
+      "excerpt": "\"excerpt\": \"time.sleep(0.5)\""
+    },
+    {
+      "kind": "blocking_sleep",
+      "path": "memory\\project_audit_report.json",
+      "line": 429,
+      "excerpt": "\"excerpt\": \"time.sleep(0.5)\""
+    },
+    {
+      "kind": "blocking_sleep",
+      "path": "memory\\project_audit_report.json",
+      "line": 435,
+      "excerpt": "\"excerpt\": \"time.sleep(2)\""
+    },
+    {
+      "kind": "blocking_sleep",
+      "path": "memory\\project_audit_report.json",
+      "line": 447,
+      "excerpt": "\"excerpt\": \"import time; time.sleep(2)\""
+    },
+    {
+      "kind": "blocking_sleep",
+      "path": "memory\\project_audit_report.json",
+      "line": 543,
+      "excerpt": "\"excerpt\": \"\\\"excerpt\\\": \\\"time.sleep(6)\\\"\""
+    },
+    {
+      "kind": "blocking_sleep",
+      "path": "memory\\project_audit_report.json",
+      "line": 549,
+      "excerpt": "\"excerpt\": \"\\\"excerpt\\\": \\\"time.sleep(0.1)\\\"\""
+    },
+    {
+      "kind": "blocking_sleep",
+      "path": "memory\\project_audit_report.json",
+      "line": 555,
+      "excerpt": "\"excerpt\": \"\\\"excerpt\\\": \\\"time.sleep(warmup_seconds)\\\"\""
+    },
+    {
+      "kind": "blocking_sleep",
+      "path": "memory\\project_audit_report.json",
+      "line": 561,
+      "excerpt": "\"excerpt\": \"\\\"excerpt\\\": \\\"time.sleep(2)\\\"\""
+    },
+    {
+      "kind": "blocking_sleep",
+      "path": "memory\\project_audit_report.json",
+      "line": 567,
+      "excerpt": "\"excerpt\": \"\\\"excerpt\\\": \\\"time.sleep(1)\\\"\""
+    },
+    {
+      "kind": "blocking_sleep",
+      "path": "memory\\project_audit_report.json",
+      "line": 573,
+      "excerpt": "\"excerpt\": \"\\\"excerpt\\\": \\\"time.sleep(0.5)\\\"\""
+    },
+    {
+      "kind": "blocking_sleep",
+      "path": "memory\\project_audit_report.json",
+      "line": 579,
+      "excerpt": "\"excerpt\": \"\\\"excerpt\\\": \\\"time.sleep(0.3)\\\"\""
+    },
+    {
+      "kind": "blocking_sleep",
+      "path": "memory\\project_audit_report.json",
+      "line": 585,
+      "excerpt": "\"excerpt\": \"\\\"excerpt\\\": \\\"time.sleep(0.3)\\\"\""
+    },
+    {
+      "kind": "blocking_sleep",
+      "path": "memory\\project_audit_report.json",
+      "line": 591,
+      "excerpt": "\"excerpt\": \"\\\"excerpt\\\": \\\"time.sleep(0.8)\\\"\""
+    },
+    {
+      "kind": "blocking_sleep",
+      "path": "memory\\project_audit_report.json",
+      "line": 597,
+      "excerpt": "\"excerpt\": \"\\\"excerpt\\\": \\\"time.sleep(0.1)\\\"\""
+    },
+    {
+      "kind": "blocking_sleep",
+      "path": "memory\\project_audit_report.json",
+      "line": 603,
+      "excerpt": "\"excerpt\": \"\\\"excerpt\\\": \\\"time.sleep(0.1)\\\"\""
+    },
+    {
+      "kind": "blocking_sleep",
+      "path": "memory\\project_audit_report.json",
+      "line": 609,
+      "excerpt": "\"excerpt\": \"\\\"excerpt\\\": \\\"time.sleep(0.3)\\\"\""
+    },
+    {
+      "kind": "blocking_sleep",
+      "path": "memory\\project_audit_report.json",
+      "line": 615,
+      "excerpt": "\"excerpt\": \"\\\"excerpt\\\": \\\"time.sleep(0.3)\\\"\""
+    },
+    {
+      "kind": "blocking_sleep",
+      "path": "memory\\project_audit_report.json",
+      "line": 621,
+      "excerpt": "\"excerpt\": \"\\\"excerpt\\\": \\\"time.sleep(2)\\\"\""
+    },
+    {
+      "kind": "blocking_sleep",
+      "path": "memory\\project_audit_report.json",
+      "line": 627,
+      "excerpt": "\"excerpt\": \"\\\"excerpt\\\": \\\"time.sleep(0.4)\\\"\""
+    },
+    {
+      "kind": "blocking_sleep",
+      "path": "memory\\project_audit_report.json",
+      "line": 633,
+      "excerpt": "\"excerpt\": \"\\\"excerpt\\\": \\\"time.sleep(72000)\\\"\""
+    },
+    {
+      "kind": "blocking_sleep",
+      "path": "memory\\project_audit_report.json",
+      "line": 639,
+      "excerpt": "\"excerpt\": \"\\\"excerpt\\\": \\\"time.sleep(3600)\\\"\""
+    },
+    {
+      "kind": "blocking_sleep",
+      "path": "memory\\project_audit_report.json",
+      "line": 645,
+      "excerpt": "\"excerpt\": \"\\\"excerpt\\\": \\\"time.sleep(3600)\\\"\""
+    },
+    {
+      "kind": "blocking_sleep",
+      "path": "memory\\project_audit_report.json",
+      "line": 651,
+      "excerpt": "\"excerpt\": \"\\\"excerpt\\\": \\\"time.sleep(5)\\\"\""
+    },
+    {
+      "kind": "blocking_sleep",
+      "path": "memory\\project_audit_report.json",
+      "line": 657,
+      "excerpt": "\"excerpt\": \"\\\"excerpt\\\": \\\"time.sleep(1.5)\\\"\""
+    },
+    {
+      "kind": "blocking_sleep",
+      "path": "memory\\project_audit_report.json",
+      "line": 663,
+      "excerpt": "\"excerpt\": \"\\\"excerpt\\\": \\\"time.sleep(1)\\\"\""
+    },
+    {
+      "kind": "blocking_sleep",
+      "path": "memory\\project_audit_report.json",
+      "line": 669,
+      "excerpt": "\"excerpt\": \"\\\"excerpt\\\": \\\"time.sleep(4)\\\"\""
+    },
+    {
+      "kind": "blocking_sleep",
+      "path": "memory\\project_audit_report.json",
+      "line": 675,
+      "excerpt": "\"excerpt\": \"\\\"excerpt\\\": \\\"time.sleep(2)\\\"\""
+    },
+    {
+      "kind": "blocking_sleep",
+      "path": "memory\\project_audit_report.json",
+      "line": 681,
+      "excerpt": "\"excerpt\": \"\\\"excerpt\\\": \\\"time.sleep(0.3)\\\"\""
+    },
+    {
+      "kind": "blocking_sleep",
+      "path": "memory\\project_audit_report.json",
+      "line": 687,
+      "excerpt": "\"excerpt\": \"\\\"excerpt\\\": \\\"time.sleep(0.15)\\\"\""
+    },
+    {
+      "kind": "blocking_sleep",
+      "path": "memory\\project_audit_report.json",
+      "line": 693,
+      "excerpt": "\"excerpt\": \"\\\"excerpt\\\": \\\"time.sleep(0.5)\\\"\""
+    },
+    {
+      "kind": "blocking_sleep",
+      "path": "memory\\project_audit_report.json",
+      "line": 699,
+      "excerpt": "\"excerpt\": \"\\\"excerpt\\\": \\\"time.sleep(0.4)\\\"\""
+    },
+    {
+      "kind": "blocking_sleep",
+      "path": "memory\\project_audit_report.json",
+      "line": 705,
+      "excerpt": "\"excerpt\": \"\\\"excerpt\\\": \\\"time.sleep(0.5)\\\"\""
+    },
+    {
+      "kind": "blocking_sleep",
+      "path": "memory\\project_audit_report.json",
+      "line": 711,
+      "excerpt": "\"excerpt\": \"\\\"excerpt\\\": \\\"time.sleep(0.4)\\\"\""
+    },
+    {
+      "kind": "blocking_sleep",
+      "path": "memory\\project_audit_report.json",
+      "line": 717,
+      "excerpt": "\"excerpt\": \"\\\"excerpt\\\": \\\"time.sleep(0.2)\\\"\""
+    },
+    {
+      "kind": "blocking_sleep",
+      "path": "memory\\project_audit_report.json",
+      "line": 723,
+      "excerpt": "\"excerpt\": \"\\\"excerpt\\\": \\\"time.sleep(0.2)\\\"\""
+    },
+    {
+      "kind": "blocking_sleep",
+      "path": "memory\\project_audit_report.json",
+      "line": 729,
+      "excerpt": "\"excerpt\": \"\\\"excerpt\\\": \\\"time.sleep(5)\\\"\""
+    },
+    {
+      "kind": "blocking_sleep",
+      "path": "memory\\project_audit_report.json",
+      "line": 735,
+      "excerpt": "\"excerpt\": \"\\\"excerpt\\\": \\\"time.sleep(check_interval)\\\"\""
+    },
+    {
+      "kind": "blocking_sleep",
+      "path": "memory\\project_audit_report.json",
+      "line": 741,
+      "excerpt": "\"excerpt\": \"\\\"excerpt\\\": \\\"time.sleep(5)\\\"\""
+    },
+    {
+      "kind": "blocking_sleep",
+      "path": "memory\\project_audit_report.json",
+      "line": 747,
+      "excerpt": "\"excerpt\": \"\\\"excerpt\\\": \\\"time.sleep(0.5)\\\"\""
+    },
+    {
+      "kind": "blocking_sleep",
+      "path": "memory\\project_audit_report.json",
+      "line": 753,
+      "excerpt": "\"excerpt\": \"\\\"excerpt\\\": \\\"time.sleep(0.5)\\\"\""
+    },
+    {
+      "kind": "blocking_sleep",
+      "path": "memory\\project_audit_report.json",
+      "line": 759,
+      "excerpt": "\"excerpt\": \"\\\"excerpt\\\": \\\"time.sleep(2) # Patronun fareyi doğru yere götürmesi için 2 saniye süre veriyoruz\\\"\""
+    },
+    {
+      "kind": "blocking_sleep",
+      "path": "memory\\project_audit_report.json",
+      "line": 765,
+      "excerpt": "\"excerpt\": \"\\\"excerpt\\\": \\\"time.sleep(0.05)\\\"\""
+    },
+    {
+      "kind": "blocking_sleep",
+      "path": "memory\\project_audit_report.json",
+      "line": 771,
+      "excerpt": "\"excerpt\": \"\\\"excerpt\\\": \\\"time.sleep(30) # Her 30 saniyede bir saati kontrol et\\\"\""
+    },
+    {
+      "kind": "blocking_sleep",
+      "path": "memory\\project_audit_report.json",
+      "line": 777,
+      "excerpt": "\"excerpt\": \"\\\"excerpt\\\": \\\"time.sleep(8) # Arka planda bir süre izleme yapar\\\"\""
+    },
+    {
+      "kind": "blocking_sleep",
+      "path": "memory\\project_audit_report.json",
+      "line": 783,
+      "excerpt": "\"excerpt\": \"\\\"excerpt\\\": \\\"time.sleep(delay_seconds)\\\"\""
+    },
+    {
+      "kind": "blocking_sleep",
+      "path": "memory\\project_audit_report.json",
+      "line": 789,
+      "excerpt": "\"excerpt\": \"\\\"excerpt\\\": \\\"time.sleep(0.1)\\\"\""
+    },
+    {
+      "kind": "blocking_sleep",
+      "path": "memory\\project_audit_report.json",
+      "line": 795,
+      "excerpt": "\"excerpt\": \"\\\"excerpt\\\": \\\"time.sleep(0.05)\\\"\""
+    },
+    {
+      "kind": "blocking_sleep",
+      "path": "memory\\project_audit_report.json",
+      "line": 801,
+      "excerpt": "\"excerpt\": \"\\\"excerpt\\\": \\\"time.sleep(0.05)\\\"\""
+    },
+    {
+      "kind": "blocking_sleep",
+      "path": "memory\\project_audit_report.json",
+      "line": 807,
+      "excerpt": "\"excerpt\": \"\\\"excerpt\\\": \\\"time.sleep(1.2)\\\"\""
+    },
+    {
+      "kind": "blocking_sleep",
+      "path": "memory\\project_audit_report.json",
+      "line": 813,
+      "excerpt": "\"excerpt\": \"\\\"excerpt\\\": \\\"time.sleep(0.2)\\\"\""
+    },
+    {
+      "kind": "blocking_sleep",
+      "path": "memory\\project_audit_report.json",
+      "line": 819,
+      "excerpt": "\"excerpt\": \"\\\"excerpt\\\": \\\"time.sleep(0.4)\\\"\""
+    },
+    {
+      "kind": "blocking_sleep",
+      "path": "memory\\project_audit_report.json",
+      "line": 825,
+      "excerpt": "\"excerpt\": \"\\\"excerpt\\\": \\\"time.sleep(0.2)\\\"\""
+    },
+    {
+      "kind": "blocking_sleep",
+      "path": "memory\\project_audit_report.json",
+      "line": 831,
+      "excerpt": "\"excerpt\": \"\\\"excerpt\\\": \\\"time.sleep(0.2)\\\"\""
+    },
+    {
+      "kind": "blocking_sleep",
+      "path": "memory\\project_audit_report.json",
+      "line": 837,
+      "excerpt": "\"excerpt\": \"\\\"excerpt\\\": \\\"time.sleep(0.3)\\\"\""
+    },
+    {
+      "kind": "blocking_sleep",
+      "path": "memory\\project_audit_report.json",
+      "line": 843,
+      "excerpt": "\"excerpt\": \"\\\"excerpt\\\": \\\"time.sleep(1)\\\"\""
+    },
+    {
+      "kind": "blocking_sleep",
+      "path": "memory\\project_audit_report.json",
+      "line": 849,
+      "excerpt": "\"excerpt\": \"\\\"excerpt\\\": \\\"time.sleep(0.2)\\\"\""
+    },
+    {
+      "kind": "blocking_sleep",
+      "path": "memory\\project_audit_report.json",
+      "line": 855,
+      "excerpt": "\"excerpt\": \"\\\"excerpt\\\": \\\"time.sleep(0.3)\\\"\""
+    },
+    {
+      "kind": "blocking_sleep",
+      "path": "memory\\project_audit_report.json",
+      "line": 861,
+      "excerpt": "\"excerpt\": \"\\\"excerpt\\\": \\\"time.sleep(0.2)\\\"\""
+    },
+    {
+      "kind": "blocking_sleep",
+      "path": "memory\\project_audit_report.json",
+      "line": 867,
+      "excerpt": "\"excerpt\": \"\\\"excerpt\\\": \\\"time.sleep(0.2)\\\"\""
+    },
+    {
+      "kind": "blocking_sleep",
+      "path": "memory\\project_audit_report.json",
+      "line": 873,
+      "excerpt": "\"excerpt\": \"\\\"excerpt\\\": \\\"time.sleep(minutes * 60)\\\"\""
+    },
+    {
+      "kind": "blocking_sleep",
+      "path": "memory\\project_audit_report.json",
+      "line": 879,
+      "excerpt": "\"excerpt\": \"\\\"excerpt\\\": \\\"time.sleep(0.1)\\\"\""
+    },
+    {
+      "kind": "blocking_sleep",
+      "path": "memory\\project_audit_report.json",
+      "line": 885,
+      "excerpt": "\"excerpt\": \"\\\"excerpt\\\": \\\"time.sleep(0.5)\\\"\""
+    },
+    {
+      "kind": "blocking_sleep",
+      "path": "memory\\project_audit_report.json",
+      "line": 891,
+      "excerpt": "\"excerpt\": \"\\\"excerpt\\\": \\\"time.sleep(0.5)\\\"\""
+    },
+    {
+      "kind": "blocking_sleep",
+      "path": "memory\\project_audit_report.json",
+      "line": 897,
+      "excerpt": "\"excerpt\": \"\\\"excerpt\\\": \\\"time.sleep(2)\\\"\""
+    },
+    {
+      "kind": "blocking_sleep",
+      "path": "memory\\project_audit_report.json",
+      "line": 903,
+      "excerpt": "\"excerpt\": \"\\\"excerpt\\\": \\\"import time; time.sleep(2)\\\"\""
+    },
+    {
+      "kind": "blocking_sleep",
+      "path": "memory\\project_audit_report.json",
+      "line": 909,
+      "excerpt": "\"excerpt\": \"\\\"excerpt\\\": \\\"\\\\\\\"excerpt\\\\\\\": \\\\\\\"time.sleep(6)\\\\\\\"\\\"\""
+    },
+    {
+      "kind": "blocking_sleep",
+      "path": "memory\\project_audit_report.json",
+      "line": 915,
+      "excerpt": "\"excerpt\": \"\\\"excerpt\\\": \\\"\\\\\\\"excerpt\\\\\\\": \\\\\\\"time.sleep(0.1)\\\\\\\"\\\"\""
+    },
+    {
+      "kind": "blocking_sleep",
+      "path": "memory\\project_audit_report.json",
+      "line": 921,
+      "excerpt": "\"excerpt\": \"\\\"excerpt\\\": \\\"\\\\\\\"excerpt\\\\\\\": \\\\\\\"time.sleep(warmup_seconds)\\\\\\\"\\\"\""
+    },
+    {
+      "kind": "blocking_sleep",
+      "path": "memory\\project_audit_report.json",
+      "line": 927,
+      "excerpt": "\"excerpt\": \"\\\"excerpt\\\": \\\"\\\\\\\"excerpt\\\\\\\": \\\\\\\"time.sleep(2)\\\\\\\"\\\"\""
+    },
+    {
+      "kind": "blocking_sleep",
+      "path": "memory\\project_audit_report.json",
+      "line": 933,
+      "excerpt": "\"excerpt\": \"\\\"excerpt\\\": \\\"\\\\\\\"excerpt\\\\\\\": \\\\\\\"time.sleep(1)\\\\\\\"\\\"\""
+    },
+    {
+      "kind": "blocking_sleep",
+      "path": "memory\\project_audit_report.json",
+      "line": 939,
+      "excerpt": "\"excerpt\": \"\\\"excerpt\\\": \\\"\\\\\\\"excerpt\\\\\\\": \\\\\\\"time.sleep(0.5)\\\\\\\"\\\"\""
+    },
+    {
+      "kind": "blocking_sleep",
+      "path": "memory\\project_audit_report.json",
+      "line": 945,
+      "excerpt": "\"excerpt\": \"\\\"excerpt\\\": \\\"\\\\\\\"excerpt\\\\\\\": \\\\\\\"time.sleep(0.3)\\\\\\\"\\\"\""
+    },
+    {
+      "kind": "blocking_sleep",
+      "path": "memory\\project_audit_report.json",
+      "line": 951,
+      "excerpt": "\"excerpt\": \"\\\"excerpt\\\": \\\"\\\\\\\"excerpt\\\\\\\": \\\\\\\"time.sleep(0.3)\\\\\\\"\\\"\""
+    },
+    {
+      "kind": "blocking_sleep",
+      "path": "memory\\project_audit_report.json",
+      "line": 957,
+      "excerpt": "\"excerpt\": \"\\\"excerpt\\\": \\\"\\\\\\\"excerpt\\\\\\\": \\\\\\\"time.sleep(0.8)\\\\\\\"\\\"\""
+    },
+    {
+      "kind": "blocking_sleep",
+      "path": "memory\\project_audit_report.json",
+      "line": 963,
+      "excerpt": "\"excerpt\": \"\\\"excerpt\\\": \\\"\\\\\\\"excerpt\\\\\\\": \\\\\\\"time.sleep(0.1)\\\\\\\"\\\"\""
+    },
+    {
+      "kind": "blocking_sleep",
+      "path": "memory\\project_audit_report.json",
+      "line": 969,
+      "excerpt": "\"excerpt\": \"\\\"excerpt\\\": \\\"\\\\\\\"excerpt\\\\\\\": \\\\\\\"time.sleep(0.1)\\\\\\\"\\\"\""
+    },
+    {
+      "kind": "blocking_sleep",
+      "path": "memory\\project_audit_report.json",
+      "line": 975,
+      "excerpt": "\"excerpt\": \"\\\"excerpt\\\": \\\"\\\\\\\"excerpt\\\\\\\": \\\\\\\"time.sleep(0.3)\\\\\\\"\\\"\""
+    },
+    {
+      "kind": "blocking_sleep",
+      "path": "memory\\project_audit_report.json",
+      "line": 981,
+      "excerpt": "\"excerpt\": \"\\\"excerpt\\\": \\\"\\\\\\\"excerpt\\\\\\\": \\\\\\\"time.sleep(0.3)\\\\\\\"\\\"\""
+    },
+    {
+      "kind": "blocking_sleep",
+      "path": "memory\\project_audit_report.json",
+      "line": 987,
+      "excerpt": "\"excerpt\": \"\\\"excerpt\\\": \\\"\\\\\\\"excerpt\\\\\\\": \\\\\\\"time.sleep(2)\\\\\\\"\\\"\""
+    },
+    {
+      "kind": "blocking_sleep",
+      "path": "memory\\project_audit_report.json",
+      "line": 993,
+      "excerpt": "\"excerpt\": \"\\\"excerpt\\\": \\\"\\\\\\\"excerpt\\\\\\\": \\\\\\\"time.sleep(0.4)\\\\\\\"\\\"\""
+    },
+    {
+      "kind": "blocking_sleep",
+      "path": "memory\\project_audit_report.json",
+      "line": 999,
+      "excerpt": "\"excerpt\": \"\\\"excerpt\\\": \\\"\\\\\\\"excerpt\\\\\\\": \\\\\\\"time.sleep(72000)\\\\\\\"\\\"\""
+    },
+    {
+      "kind": "blocking_sleep",
+      "path": "memory\\project_audit_report.json",
+      "line": 1005,
+      "excerpt": "\"excerpt\": \"\\\"excerpt\\\": \\\"\\\\\\\"excerpt\\\\\\\": \\\\\\\"time.sleep(3600)\\\\\\\"\\\"\""
+    },
+    {
+      "kind": "blocking_sleep",
+      "path": "memory\\project_audit_report.json",
+      "line": 1011,
+      "excerpt": "\"excerpt\": \"\\\"excerpt\\\": \\\"\\\\\\\"excerpt\\\\\\\": \\\\\\\"time.sleep(3600)\\\\\\\"\\\"\""
+    },
+    {
+      "kind": "blocking_sleep",
+      "path": "memory\\project_audit_report.json",
+      "line": 1017,
+      "excerpt": "\"excerpt\": \"\\\"excerpt\\\": \\\"\\\\\\\"excerpt\\\\\\\": \\\\\\\"time.sleep(5)\\\\\\\"\\\"\""
+    },
+    {
+      "kind": "blocking_sleep",
+      "path": "memory\\project_audit_report.json",
+      "line": 1023,
+      "excerpt": "\"excerpt\": \"\\\"excerpt\\\": \\\"\\\\\\\"excerpt\\\\\\\": \\\\\\\"time.sleep(1.5)\\\\\\\"\\\"\""
+    },
+    {
+      "kind": "blocking_sleep",
+      "path": "memory\\project_audit_report.json",
+      "line": 1029,
+      "excerpt": "\"excerpt\": \"\\\"excerpt\\\": \\\"\\\\\\\"excerpt\\\\\\\": \\\\\\\"time.sleep(1)\\\\\\\"\\\"\""
+    },
+    {
+      "kind": "blocking_sleep",
+      "path": "memory\\project_audit_report.json",
+      "line": 1035,
+      "excerpt": "\"excerpt\": \"\\\"excerpt\\\": \\\"\\\\\\\"excerpt\\\\\\\": \\\\\\\"time.sleep(4)\\\\\\\"\\\"\""
+    },
+    {
+      "kind": "blocking_sleep",
+      "path": "memory\\project_audit_report.json",
+      "line": 1041,
+      "excerpt": "\"excerpt\": \"\\\"excerpt\\\": \\\"\\\\\\\"excerpt\\\\\\\": \\\\\\\"time.sleep(2)\\\\\\\"\\\"\""
+    },
+    {
+      "kind": "blocking_sleep",
+      "path": "memory\\project_audit_report.json",
+      "line": 1047,
+      "excerpt": "\"excerpt\": \"\\\"excerpt\\\": \\\"\\\\\\\"excerpt\\\\\\\": \\\\\\\"time.sleep(0.3)\\\\\\\"\\\"\""
+    },
+    {
+      "kind": "blocking_sleep",
+      "path": "memory\\project_audit_report.json",
+      "line": 1053,
+      "excerpt": "\"excerpt\": \"\\\"excerpt\\\": \\\"\\\\\\\"excerpt\\\\\\\": \\\\\\\"time.sleep(0.15)\\\\\\\"\\\"\""
+    },
+    {
+      "kind": "blocking_sleep",
+      "path": "memory\\project_audit_report.json",
+      "line": 1059,
+      "excerpt": "\"excerpt\": \"\\\"excerpt\\\": \\\"\\\\\\\"excerpt\\\\\\\": \\\\\\\"time.sleep(0.5)\\\\\\\"\\\"\""
+    },
+    {
+      "kind": "blocking_sleep",
+      "path": "memory\\project_audit_report.json",
+      "line": 1065,
+      "excerpt": "\"excerpt\": \"\\\"excerpt\\\": \\\"\\\\\\\"excerpt\\\\\\\": \\\\\\\"time.sleep(0.4)\\\\\\\"\\\"\""
+    },
+    {
+      "kind": "blocking_sleep",
+      "path": "memory\\project_audit_report.json",
+      "line": 1071,
+      "excerpt": "\"excerpt\": \"\\\"excerpt\\\": \\\"\\\\\\\"excerpt\\\\\\\": \\\\\\\"time.sleep(0.5)\\\\\\\"\\\"\""
+    },
+    {
+      "kind": "blocking_sleep",
+      "path": "memory\\project_audit_report.json",
+      "line": 1077,
+      "excerpt": "\"excerpt\": \"\\\"excerpt\\\": \\\"\\\\\\\"excerpt\\\\\\\": \\\\\\\"time.sleep(0.4)\\\\\\\"\\\"\""
+    },
+    {
+      "kind": "blocking_sleep",
+      "path": "memory\\project_audit_report.json",
+      "line": 1083,
+      "excerpt": "\"excerpt\": \"\\\"excerpt\\\": \\\"\\\\\\\"excerpt\\\\\\\": \\\\\\\"time.sleep(0.2)\\\\\\\"\\\"\""
+    },
+    {
+      "kind": "blocking_sleep",
+      "path": "memory\\project_audit_report.json",
+      "line": 1089,
+      "excerpt": "\"excerpt\": \"\\\"excerpt\\\": \\\"\\\\\\\"excerpt\\\\\\\": \\\\\\\"time.sleep(0.2)\\\\\\\"\\\"\""
+    },
+    {
+      "kind": "blocking_sleep",
+      "path": "memory\\project_audit_report.json",
+      "line": 1095,
+      "excerpt": "\"excerpt\": \"\\\"excerpt\\\": \\\"\\\\\\\"excerpt\\\\\\\": \\\\\\\"time.sleep(5)\\\\\\\"\\\"\""
+    },
+    {
+      "kind": "blocking_sleep",
+      "path": "memory\\project_audit_report.json",
+      "line": 1101,
+      "excerpt": "\"excerpt\": \"\\\"excerpt\\\": \\\"\\\\\\\"excerpt\\\\\\\": \\\\\\\"time.sleep(check_interval)\\\\\\\"\\\"\""
+    },
+    {
+      "kind": "blocking_sleep",
+      "path": "memory\\project_audit_report.json",
+      "line": 1107,
+      "excerpt": "\"excerpt\": \"\\\"excerpt\\\": \\\"\\\\\\\"excerpt\\\\\\\": \\\\\\\"time.sleep(5)\\\\\\\"\\\"\""
+    },
+    {
+      "kind": "blocking_sleep",
+      "path": "memory\\project_audit_report.json",
+      "line": 1113,
+      "excerpt": "\"excerpt\": \"\\\"excerpt\\\": \\\"\\\\\\\"excerpt\\\\\\\": \\\\\\\"time.sleep(0.5)\\\\\\\"\\\"\""
+    },
+    {
+      "kind": "blocking_sleep",
+      "path": "memory\\project_audit_report.json",
+      "line": 1119,
+      "excerpt": "\"excerpt\": \"\\\"excerpt\\\": \\\"\\\\\\\"excerpt\\\\\\\": \\\\\\\"time.sleep(0.5)\\\\\\\"\\\"\""
+    },
+    {
+      "kind": "blocking_sleep",
+      "path": "memory\\project_audit_report.json",
+      "line": 1125,
+      "excerpt": "\"excerpt\": \"\\\"excerpt\\\": \\\"\\\\\\\"excerpt\\\\\\\": \\\\\\\"time.sleep(2) # Patronun fareyi doğru yere götürmesi için 2 saniye süre veriyoruz\\\\\\\"\\\"\""
+    },
+    {
+      "kind": "blocking_sleep",
+      "path": "memory\\project_audit_report.json",
+      "line": 1131,
+      "excerpt": "\"excerpt\": \"\\\"excerpt\\\": \\\"\\\\\\\"excerpt\\\\\\\": \\\\\\\"time.sleep(0.05)\\\\\\\"\\\"\""
+    },
+    {
+      "kind": "blocking_sleep",
+      "path": "memory\\project_audit_report.json",
+      "line": 1137,
+      "excerpt": "\"excerpt\": \"\\\"excerpt\\\": \\\"\\\\\\\"excerpt\\\\\\\": \\\\\\\"time.sleep(30) # Her 30 saniyede bir saati kontrol et\\\\\\\"\\\"\""
+    },
+    {
+      "kind": "blocking_sleep",
+      "path": "memory\\project_audit_report.json",
+      "line": 1143,
+      "excerpt": "\"excerpt\": \"\\\"excerpt\\\": \\\"\\\\\\\"excerpt\\\\\\\": \\\\\\\"time.sleep(8) # Arka planda bir süre izleme yapar\\\\\\\"\\\"\""
+    }
+  ]
+}

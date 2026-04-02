@@ -1,0 +1,149 @@
+{
+  "timestamp": "2026-04-02T08:30:42.936943",
+  "cpu_percent": 70.5,
+  "memory_percent": 46.1,
+  "disk_percent": 91.2,
+  "battery_percent": null,
+  "battery_plugged": null,
+  "top_processes": [
+    {
+      "name": "System Idle Process",
+      "cpu_percent": 145.2,
+      "memory_percent": 0.0
+    },
+    {
+      "name": "python.exe",
+      "cpu_percent": 94.1,
+      "memory_percent": 0.85
+    },
+    {
+      "name": "Spotify.exe",
+      "cpu_percent": 21.0,
+      "memory_percent": 1.83
+    },
+    {
+      "name": "MsMpEng.exe",
+      "cpu_percent": 12.4,
+      "memory_percent": 1.89
+    },
+    {
+      "name": "AUEPMaster.exe",
+      "cpu_percent": 7.5,
+      "memory_percent": 0.03
+    },
+    {
+      "name": "explorer.exe",
+      "cpu_percent": 5.6,
+      "memory_percent": 1.64
+    },
+    {
+      "name": "System",
+      "cpu_percent": 4.8,
+      "memory_percent": 0.0
+    },
+    {
+      "name": "dwm.exe",
+      "cpu_percent": 4.0,
+      "memory_percent": 0.41
+    },
+    {
+      "name": "audiodg.exe",
+      "cpu_percent": 3.2,
+      "memory_percent": 0.09
+    },
+    {
+      "name": "Spotify.exe",
+      "cpu_percent": 2.7,
+      "memory_percent": 1.8
+    }
+  ],
+  "context_snapshot": {
+    "timestamp": "2026-04-02T08:30:43.953892",
+    "workspace": "C:\\Users\\Izoly\\Downloads\\Mark-XXX-main\\Mark-XXX-main",
+    "cpu_percent": 64.2,
+    "memory_percent": 46.1,
+    "top_processes": [
+      "system idle process",
+      "system",
+      "fontdrvhost.exe",
+      "registry",
+      "smss.exe",
+      "svchost.exe",
+      "csrss.exe",
+      "wininit.exe",
+      "csrss.exe",
+      "svchost.exe",
+      "services.exe",
+      "lsass.exe",
+      "svchost.exe",
+      "winlogon.exe",
+      "fontdrvhost.exe",
+      "textinputhost.exe",
+      "ctfmon.exe",
+      "svchost.exe",
+      "svchost.exe",
+      "svchost.exe",
+      "svchost.exe",
+      "svchost.exe",
+      "svchost.exe",
+      "searchfilterhost.exe",
+      "svchost.exe",
+      "svchost.exe",
+      "svchost.exe",
+      "svchost.exe",
+      "dwm.exe",
+      "svchost.exe"
+    ],
+    "signals": {
+      "opera_gx_active": false,
+      "browser_active": true,
+      "gaming_active": false,
+      "creative_tools_active": false
+    }
+  },
+  "intent_matrix": [
+    {
+      "intent": "system_status",
+      "score": 0.85
+    },
+    {
+      "intent": "search",
+      "score": 0.15
+    },
+    {
+      "intent": "open_app",
+      "score": 0.1
+    },
+    {
+      "intent": "focus_mode",
+      "score": 0.05
+    },
+    {
+      "intent": "workspace_mode",
+      "score": 0.05
+    }
+  ],
+  "fallback_protocols": {
+    "api": [
+      "Yerel yapılandırmayı yeniden yükle",
+      "Alternatif anahtar veya ikinci yapılandırma dosyasını dene",
+      "Yerel fallback çıktısı üret ve kullanıcı akışını durdurma"
+    ],
+    "audio": [
+      "Ses giriş aygıtını yeniden bağlamayı dene",
+      "Yalnızca yazılı transkripsiyon moduna düş",
+      "Durumu logla ve ana oturumu yeniden başlat"
+    ]
+  },
+  "project_audit_summary": {
+    "scanned_files": 97,
+    "total_findings": 337,
+    "by_kind": {
+      "blocking_sleep": 292,
+      "infinite_loop": 15,
+      "hard_exit": 2,
+      "text_encoding": 28
+    }
+  },
+  "project_audit_report": "memory\\project_audit_report.json"
+}
